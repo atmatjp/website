@@ -9,7 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^6.1.1",
+    "astro": "^7.5.5",
     "fslightbox": "^3.4.1",
     "jsbarcode": "^3.12.3",
     "luminous-lightbox": "^2.4.0",

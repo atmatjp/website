@@ -10,22 +10,40 @@ import PixelCat from "../components/PixelCat.astro";
   </div>
 
   <dl class="profile">
-    <dt>Name:</dt>
+    <dt>名前:</dt>
     <dd>小林</dd>
-    <dt>Location:</dt>
-    <dd>大阪府</dd>
-    <dt>Age:</dt>
-    <dd><a href="/fist/">21歳</a></dd>
-    <dt>Interests&Hobbies:</dt>
+    <dt>所在地:</dt>
+    <dd>日本国</dd>
+    <dt>生年月日,年齢:</dt>
+    <dd>
+      050607 / <a href="/fist/">21</a>
+    </dd>
+    <dt>興味,趣味:</dt>
     <dd>インフラ、ハードウェア、旅行、ゲーム</dd>
+    <dt>お品書き:</dt>
+    <dd>
+      <ul>
+        <li>
+          <a href="">写真</a>
+        </li>
+        <li>
+          <a href="/work/">作ったものとか</a>
+        </li>
+        <li>
+          <a href="/server/">サーバー</a>
+        </li>
+        <li>
+          <a href="/link/">リンク</a>
+        </li>
+      </ul>
+    </dd>
   </dl>
 
-
-  
-
+  <h2>Link</h2>
   <ul>
     <li>
-      Misskey: <a
+      Misskey:{" "}
+      <a
         href="https://msk.onji.cc/@atmatjp"
         target="_blank"
         style="display: inline-flex; align-items: center; gap: 0.2rem;"
@@ -42,15 +60,15 @@ import PixelCat from "../components/PixelCat.astro";
           stroke-linecap="round"
           stroke-linejoin="round"
         >
-          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-          ></path>
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
           <polyline points="15 3 21 3 21 9"></polyline>
           <line x1="10" y1="14" x2="21" y2="3"></line>
         </svg>
       </a>
     </li>
     <li>
-      LastFM: <a
+      LastFM:{" "}
+      <a
         href="https://www.last.fm/user/atmatjp"
         target="_blank"
         style="display: inline-flex; align-items: center; gap: 0.2rem;"
@@ -67,15 +85,15 @@ import PixelCat from "../components/PixelCat.astro";
           stroke-linecap="round"
           stroke-linejoin="round"
         >
-          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-          ></path>
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
           <polyline points="15 3 21 3 21 9"></polyline>
           <line x1="10" y1="14" x2="21" y2="3"></line>
         </svg>
       </a>
     </li>
     <li>
-      GitHub: <a
+      GitHub:{" "}
+      <a
         href="https://github.com/atmatjp"
         target="_blank"
         style="display: inline-flex; align-items: center; gap: 0.2rem;"
@@ -92,15 +110,15 @@ import PixelCat from "../components/PixelCat.astro";
           stroke-linecap="round"
           stroke-linejoin="round"
         >
-          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-          ></path>
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
           <polyline points="15 3 21 3 21 9"></polyline>
           <line x1="10" y1="14" x2="21" y2="3"></line>
         </svg>
       </a>
     </li>
     <li>
-      公開鍵(GnuPG): <a
+      公開鍵(GnuPG):{" "}
+      <a
         href="https://github.com/atmatjp.gpg"
         target="_blank"
         style="display: inline-flex; align-items: center; gap: 0.2rem;"
@@ -117,8 +135,7 @@ import PixelCat from "../components/PixelCat.astro";
           stroke-linecap="round"
           stroke-linejoin="round"
         >
-          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-          ></path>
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
           <polyline points="15 3 21 3 21 9"></polyline>
           <line x1="10" y1="14" x2="21" y2="3"></line>
         </svg>
@@ -153,8 +170,7 @@ import PixelCat from "../components/PixelCat.astro";
           stroke-linecap="round"
           stroke-linejoin="round"
         >
-          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"
-          ></path>
+          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
           <polyline points="15 3 21 3 21 9"></polyline>
           <line x1="10" y1="14" x2="21" y2="3"></line>
         </svg>
@@ -164,12 +180,12 @@ import PixelCat from "../components/PixelCat.astro";
 </Layout>
 
 <style>
-.profile dt {
-  font-size: 0.85rem;
-  opacity: 0.6;
-}
-.profile dd {
-  margin: 0 0 0.8rem;
-  font-size: 1.2rem;
-}
+  .profile dt {
+    font-size: 0.85rem;
+    opacity: 0.6;
+  }
+  .profile dd {
+    margin: 0 0 0.8rem;
+    font-size: 1.2rem;
+  }
 </style>

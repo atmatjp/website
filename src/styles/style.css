@@ -12,6 +12,7 @@ body {
     font-size: 16px;
     background-color:rgb(10, 10, 10);
     overflow-wrap: anywhere;
+    opacity: 0.7;
 }
 
 .all {
@@ -68,4 +69,3 @@ img {
 .lum-gallery-button {
   display: none !important;
 }
-

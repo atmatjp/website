@@ -4,12 +4,14 @@ import Layout from "../../layouts/Layout.astro";
 
 <Layout title="Server">
   <a href="https://r2.onji.cc/website/public/mate-05.png" class="luminous">
-  <img src="https://r2.onji.cc/website/public/mate-05.png" alt="jitaku" width="auto" />
+    <img
+      src="https://r2.onji.cc/website/public/mate-05.png"
+      alt="jitaku"
+      width="auto"
+    />
   </a>
-  <p>
-   NECのmateで構成された自宅サーバー群です。
-  </p>
-  <h2>スペック </h2>
+  <p>NECのmateで構成された自宅サーバー群です。</p>
+  <h2>スペック</h2>
   <table>
     <thead>
       <tr>
@@ -20,34 +22,25 @@ import Layout from "../../layouts/Layout.astro";
     <tbody>
       <tr>
         <td>構成</td>
-        <td>i5-8500T (3台) / i3-9100T (2台)</td>
+        <td>
+          i5-8500T <s>(3台)</s> (2台) / i3-9100T (2台)
+        </td>
       </tr>
       <tr>
         <td>合計コア / スレッド</td>
-        <td>26コア / 26スレッド</td>
+        <td>20コア / 20スレッド</td>
       </tr>
       <tr>
         <td>合計メモリ (RAM)</td>
-        <td>DDR4 SO-DIMM: 40GB</td>
-      </tr>
-      <tr>
-        <td>合計ストレージ</td>
-        <td>
-          NVMe SSD: 1.2TB<br />
-          HDD: 1TB
-        </td>
+        <td>DDR4 SO-DIMM: 32GB</td>
       </tr>
       <tr>
         <td>OS</td>
         <td>Debian/FreeBSD</td>
       </tr>
-      <tr>
-        <td>備考</td>
-        <td>ストレージ不良により現在稼働しているマシンは３台です。</td>
-      </tr>
     </tbody>
   </table>
-<!--
+  <!--
   <p>
     所有マシンの一覧は<a href="/machine/">こちら</a>
   </p>
